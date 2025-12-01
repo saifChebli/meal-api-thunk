@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+
+.hero-section{
+    background-image: url("./Seafood Pizza on Rustic Wooden Board.png");
+    background-size: cover;
+}
